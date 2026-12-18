@@ -1,1 +1,2 @@
-# SmartApp scenario project configuration
+name: code_for_app
+entryPoint: main.sc
