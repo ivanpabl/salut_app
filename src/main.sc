@@ -46,17 +46,14 @@ theme: /
             var evaText = String($request.query || "").trim();
             var evaAnswer = "Не удалось связаться с Евой.";
             try {
-                var evaKey = typeof EVA_TOKEN !== "undefined" ? EVA_TOKEN : "";
                 if (!evaText || evaText.charAt(0) === "/") {
                     evaAnswer = "Повтори, пожалуйста.";
-                } else if (!evaKey) {
-                    evaAnswer = "Не вижу токен Евы в настройках сценария.";
                 } else if (evaText.length > 600) {
                     evaAnswer = "Попробуй сказать покороче.";
                 } else {
                     var evaResult = $http.query("https://cure-salvage-pavilion.ngrok-free.dev/eva", {
                         method: "POST",
-                        headers: {"Content-Type": "application/json", "Authorization": "Bearer " + evaKey, "ngrok-skip-browser-warning": "1"},
+                        headers: {"Content-Type": "application/json", "Authorization": "$EVA_TOKEN", "ngrok-skip-browser-warning": "1"},
                         body: {text: evaText},
                         dataType: "json",
                         timeout: 9500
