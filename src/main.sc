@@ -9,7 +9,7 @@ theme: /
     state: Dedushka
         q!: (алахуакбар|аллахуакбар|алаху акбар|аллаху акбар|аллах акбар)
         a: Включаю музыку.
-        audio: https://content-smi.sberdevices.ru/10059878/10059877/Q7zFAvHNV0OJLhDV.wav || name = "dedushka.wav", source = "user"
+        audio: https://content-smi.sberdevices.ru/10059878/10059877/YoUBtAvYlJEE52JG.wav || name = "dedushka-60s.wav", source = "user"
 
     state: Applause
         q!: аплодисменты
